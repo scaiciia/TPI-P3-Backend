@@ -1,0 +1,35 @@
+plugins {
+    id 'java'
+    id 'application'
+}
+
+group = 'ar.edu.tup.programacion3'
+version = '1.0.0'
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'org.hibernate.orm:hibernate-core:6.5.2.Final'
+    implementation 'com.h2database:h2:2.2.224'
+}
+
+application {
+    mainClass = 'com.tp.jpa.Main'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+
+// Permite leer datos desde la consola con `./gradlew run`.
+run {
+    standardInput = System.in
+}
