@@ -1,0 +1,12 @@
+.gradle/
+build/
+bin/
+out/
+.idea/
+*.iml
+.vscode/
+
+# Base H2 en modo archivo
+data/*.mv.db
+data/*.trace.db
+data/*.lock.db
