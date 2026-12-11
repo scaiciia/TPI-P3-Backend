@@ -285,8 +285,3 @@ Este backend **no** se conecta con el frontend web. No hay llamadas HTTP, ni COR
 La integración futura entre ambos proyectos queda fuera del alcance de esta entrega.
 
 ---
-
-## 13. Autor
-
-**Santiago Caiciia Massello**
-Programación III — TUPaD — UTN
