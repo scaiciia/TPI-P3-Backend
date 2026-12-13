@@ -7,6 +7,4 @@ out/
 .vscode/
 
 # Base H2 en modo archivo
-data/*.mv.db
-data/*.trace.db
-data/*.lock.db
+data/

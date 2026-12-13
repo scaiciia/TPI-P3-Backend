@@ -1,7 +1,9 @@
-# # TPI - Programación III - FoodStore
+# TPI - Programación III - FoodStore
 
  - Nombre: Santiago Caiciia Massello
  - Comisión 11
+ - [Repositorio Github](https://github.com/scaiciia/TPI-P3-Backend)
+ - [Enlace vídeo](https://drive.google.com/file/d/1ofvLKhBEPyNUCAfkxpyM9tfA8d5q-uSX/view?usp=sharing)
 
 ---
 
